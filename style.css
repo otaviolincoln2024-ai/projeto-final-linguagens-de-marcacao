@@ -9,7 +9,7 @@
 /* BODY + BACKGROUND */
 body {
     margin: 0;
-    background: url('background.png');
+    background: url('IMG/background.png');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -171,7 +171,7 @@ body::before {
 }
 
 .icon-btn {
-    width: 35px;
+    width: 155px;
 }
 
 .btn-option span {
@@ -186,7 +186,7 @@ body::before {
 
 .horarios {
     position: relative;
-    background-image: url("images.jpg");
+    background-image: url("IMG/images.jpg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -387,7 +387,7 @@ body::before {
 }
 
 .novidades {
-    background-image: url('images.jpg');
+    background-image: url('IMG/images.jpg');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
