@@ -1,0 +1,410 @@
+/* FONTES */
+@font-face {
+    font-family: 'Gotham';
+    src: url('Gotham.ttf');
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap');
+
+/* BODY + BACKGROUND */
+body {
+    margin: 0;
+    background: url('background.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* filtro esbranquiçado */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.28);
+    backdrop-filter: blur(1px);
+    z-index: -1;
+}
+
+/* HEADER */
+.topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 50px;
+    background: white;
+    box-shadow: 0 20px 15px rgba(0, 0, 0, 0.11);
+}
+
+/* LOGO */
+.logo-small {
+    font-family: 'Gotham', sans-serif;
+    font-size: 30px;
+    color: black;
+    letter-spacing: 2px;
+}
+
+.logo-big {
+    font-family: 'Gotham-Regular', sans-serif;
+    font-size: 42px;
+    font-weight: 700;
+    color: #b5ff72;
+    margin-top: -8px;
+    letter-spacing: 2px;
+}
+
+/* MENU */
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    font-family: 'Lato', sans-serif;
+    font-size: 18px;
+    letter-spacing: 2px;
+}
+
+.menu a {
+    color: black;
+    text-decoration: none;
+}
+
+/* ICONE HOME */
+.home-btn {
+    width: 45px;
+    height: 45px;
+    background: #7fe667;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.home-icon {
+    width: 22px;
+}
+
+/* ÍCONES DIREITA */
+.icons {
+    display: flex;
+    gap: 20px;
+    font-size: 26px;
+}
+
+/* ====================== */
+/*      ÁREA DO MEIO      */
+/* ====================== */
+.mid-area {
+    width: 100%;
+    padding: 80px 0 120px 0;
+    position: relative;
+    text-align: center;
+}
+
+/* FOLDER DE FUNDO */
+.mid-area::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    height: 100%;
+    border-radius: 25px;
+    z-index: -1;
+}
+
+/* CONTAINER GERAL */
+.mid-container {
+    width: 100%;
+    max-width: 1400px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+/* COLUNAS DE IMAGENS */
+.side-images {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.side-images img {
+    width: 300px;
+    border-radius: 15px;
+    object-fit: cover;
+}
+
+/* VÍDEO CENTRAL */
+.center-video video {
+    width: 520px;
+    border-radius: 18px;
+    object-fit: cover;
+}
+
+/* ====================== */
+/*      BOTÕES VERDES     */
+/* ====================== */
+
+.buttons-row {
+    display: flex;
+    justify-content: center;
+    gap: 70px;
+    margin-top: 80px;
+}
+
+.btn-option {
+    background: #7fe667;
+    padding: 26px 40px;
+    border-radius: 18px;
+    width: 180px;
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.icon-btn {
+    width: 35px;
+}
+
+.btn-option span {
+    font-family: 'Lato', sans-serif;
+    font-size: 22px;
+    color: white;
+    letter-spacing: 0.8px;
+}
+
+
+/* HORARIO */
+
+.horarios {
+    position: relative;
+    background-image: url("images.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 120px 0;
+}
+
+.horarios::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(255, 255, 255, 0.45);
+    z-index: 0;
+}
+
+.caixa-horarios {
+    position: relative;
+    z-index: 1;
+    width: 90%;
+    max-width: 1400px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    /* 3 COLUNAS */
+    gap: 80px;
+
+    align-items: center;
+    /* alinha vertical */
+    text-align: center;
+    /* centraliza conteúdo */
+}
+
+/* COLUNA 1 – TITULO */
+.titulo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: -120px;
+}
+
+.relogio {
+    font-size: 160px;
+    /* RELÓGIO GRANDE COMO NO MODELO */
+    margin-bottom: 5px;
+}
+
+.titulo h2 {
+    font-family: 'Gotham', sans-serif;
+    font-size: 40px;
+    margin: 0;
+}
+
+.titulo p {
+    margin-top: 12px;
+    font-size: 22px;
+    max-width: 260px;
+}
+
+/* COLUNA 2 E 3 – BLOCOS */
+.colunas {
+    display: contents;
+    /* permite blocos ocuparem colunas do grid */
+}
+
+.bloco h3 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.bloco p {
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+/* SERVICOS */
+
+.servicos-home {
+    text-align: center;
+    padding: 40px 0;
+}
+
+.titulo-servicos {
+    font-size: 32px;
+    font-weight: 300;
+    margin-bottom: 40px;
+}
+
+.cards-servicos {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 260px;
+    text-align: center;
+}
+
+.card-img {
+    width: 260px;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    font-size: 28px;
+    font-weight: 300;
+}
+
+.card p {
+    color: #555;
+    margin: 8px 0 15px;
+    line-height: 1.4;
+}
+
+.btn-servico {
+    display: inline-block;
+    background: #7ed957;
+    padding: 10px 35px;
+    border-radius: 25px;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.btn-servico:hover {
+    background: #6bc74e;
+}
+
+/* ====================== */
+/*     ULTIMAS NOVIDADES  */
+/* ====================== */
+
+.novidades {
+    text-align: center;
+    padding: 80px 0;
+    font-family: 'Gotham', sans-serif;
+}
+
+.titulo-novidades {
+    font-size: 55px;
+    font-weight: 300;
+    letter-spacing: 3px;
+    margin-bottom: 50px;
+}
+
+.carousel {
+    position: relative;
+    width: 100%;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.seta {
+    position: absolute;
+    top: 40%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    font-size: 38px;
+    cursor: pointer;
+}
+
+.seta-esq {
+    left: -60px;
+}
+
+.seta-dir {
+    right: -60px;
+}
+
+.novidades-cards {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.card-nov {
+    width: 360px;
+}
+
+.card-nov img {
+    width: 100%;
+    height: 210px;
+    border-radius: 22px;
+    object-fit: cover;
+}
+
+.card-nov p {
+    margin-top: 25px;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1.3;
+}
+
+.novidades {
+    background-image: url('images.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+.novidades::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(255, 255, 255, 0.45);
+    backdrop-filter: blur(2px);
+    z-index: 0;
+}
+
+
+.novidades * {
+    position: relative;
+    z-index: 1;
+}
