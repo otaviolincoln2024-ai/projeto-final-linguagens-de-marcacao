@@ -6,10 +6,19 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap');
 
+@media (max-width: 768px) {
+}    
+html,
+body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+
 /* BODY + BACKGROUND */
 body {
     margin: 0;
-    background: url('IMG/background.png');
+    background: url('IMG/background.png') no-repeat center top fixed;;
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -180,7 +189,7 @@ body::before {
 }
 
 .icon-btn {
-    font-size: 505px;   
+    font-size: 505px;
     display: flex;
     justify-content: center;
 }
@@ -428,6 +437,8 @@ body::before {
     padding: 60px 0 30px 0;
     margin-top: 0;
     font-family: "Lato", sans-serif;
+    position: relative;
+    z-index: 2;
 }
 
 .footer-container {
